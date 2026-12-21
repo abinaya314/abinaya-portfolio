@@ -2924,3 +2924,26 @@ html {
     }
 
 }
+/* MOBILE NAVIGATION VISIBILITY */
+@media screen and (max-width: 600px) {
+    .navigation {
+        display: flex !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        position: absolute !important;
+        top: 20px !important;
+        left: 4% !important;
+        right: 4% !important;
+        width: 92% !important;
+        justify-content: center !important;
+        flex-wrap: wrap !important;
+        z-index: 20 !important;
+        transform: none !important;
+    }
+
+    .navigation a {
+        color: #000 !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+    }
+}

@@ -3032,3 +3032,24 @@ html {
     }
 
 }
+/* =====================================
+   MOBILE INTRODUCTION POSITIONING
+===================================== */
+
+@media screen and (max-width: 600px) {
+
+    .intro-content {
+        position: absolute !important;
+        top: 28% !important;
+        left: 7% !important;
+        right: 7% !important;
+        width: auto !important;
+        transform: translateY(-50%) !important;
+        z-index: 5 !important;
+    }
+
+    .intro-content.show {
+        transform: translateY(-50%) !important;
+    }
+
+}

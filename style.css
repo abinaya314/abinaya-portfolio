@@ -2654,3 +2654,9 @@ html {
 .project-link i {
     font-size: 13px;
 }
+/* SEND MESSAGE BUTTON - WHITE TEXT */
+
+.contact-form button,
+.contact-form button i {
+    color: #ffffff !important;
+}

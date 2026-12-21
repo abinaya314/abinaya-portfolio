@@ -232,9 +232,9 @@ if (contactForm) {
             console.error("EmailJS Error:", error);
 
             formStatus.textContent =
-                "Message could not be sent. Please try again.";
+    "Email Error: " + (error.text || error.message || "Unknown error");
 
-            formStatus.style.color = "#dc3545";
+formStatus.style.color = "#dc3545";
 
         })
 

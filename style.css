@@ -2878,3 +2878,49 @@ html {
     }
 
 }
+/* MOBILE INTRODUCTION POSITIONING */
+
+@media screen and (max-width: 600px) {
+
+    .intro-content {
+        position: absolute !important;
+        top: 37% !important;
+        left: 7% !important;
+        right: 7% !important;
+        width: auto !important;
+        transform: translateY(-50%) !important;
+        z-index: 5 !important;
+    }
+
+    .intro-content.show {
+        transform: translateY(-50%) !important;
+    }
+
+    .availability-badge {
+        font-size: 10px;
+        padding: 8px 12px;
+        margin-bottom: 20px;
+    }
+
+    .intro-content h3 {
+        font-size: 19px;
+        margin-bottom: 12px;
+    }
+
+    .intro-content h1 {
+        font-size: 38px;
+        white-space: normal;
+        line-height: 1.2;
+    }
+
+    .profession {
+        font-size: 12px;
+        white-space: normal;
+    }
+
+    .social-links {
+        margin-top: 22px;
+        gap: 14px;
+    }
+
+}

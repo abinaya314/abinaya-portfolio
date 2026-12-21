@@ -2947,3 +2947,15 @@ html {
         visibility: visible !important;
     }
 }
+/* MOBILE HERO SPACING ADJUSTMENT */
+@media screen and (max-width: 600px) {
+
+    .right-section::before {
+        height: 46% !important;
+    }
+
+    .profile-container {
+        height: 46% !important;
+    }
+
+}

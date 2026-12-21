@@ -2997,3 +2997,38 @@ html {
         object-position: bottom center !important;
     }
 }
+/* =====================================
+   MOBILE HERO LAYERING FIX
+===================================== */
+
+@media screen and (max-width: 600px) {
+
+    .left-section {
+        z-index: 4 !important;
+        background: transparent !important;
+        pointer-events: none;
+    }
+
+    .intro-content {
+        z-index: 5 !important;
+        pointer-events: auto;
+    }
+
+    .right-section {
+        z-index: 3 !important;
+    }
+
+    .right-section::before {
+        z-index: 0;
+    }
+
+    .profile-container {
+        z-index: 2 !important;
+    }
+
+    .navigation {
+        z-index: 20 !important;
+        pointer-events: auto;
+    }
+
+}
